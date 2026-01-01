@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>گل یا پوچ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Modern Modal -->
+    <div class="modal" id="gameModal">
+        <div class="modal-content">
+            <h2 id="modalTitle">Game Over</h2>
+            <p id="modalMessage">Time's up! Game over.</p>
+            <button class="modal-button" onclick="closeModal()">OK</button>
+        </div>
+    </div>
+    
+    <div class="container">
+        <h1>گل یا پوچ</h1>
+        
+        <div class="timer-display">
+            <span class="timer-value">1:00</span>
+        </div>
+        
+        <div class="main-content">
+            <div class="left-section">
+                <div class="video-container">
+                    <video id="gameVideo" src="./1101 (1)(1).mp4" muted></video>
+                    <img id="closedHandImage" src="./closedhand.png" alt="Closed Hand" style="display: none; width: 100%; height: 100%; object-fit: contain;">
+                </div>
+                
+                <div class="controls">
+                    <button class="start"><span>Start Game</span></button>
+                    <button class="left"><span>Left Hand</span></button>
+                    <button class="right"><span>Right Hand</span></button>
+                    <button class="empty"><span>Empty Playing</span></button>
+                </div>
+            </div>
+            
+            <div class="right-section">
+                <div class="stats">
+                    <div class="stat-item">
+                        <p class="user-score">User Score: 0</p>
+                    </div>
+                    <div class="stat-item">
+                        <p class="system-score">System Score: 0</p>
+                    </div>
+                    <div class="stat-item">
+                        <p class="empthy-play">Empty Playing: 0</p>
+                    </div>
+                    <div class="stat-item">
+                        <p class="game-state">Game State: Not Playing</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div style="width: 100%; margin-top: 1rem;" class="start controls">developed by AmirMahdi(Sultani)</div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
